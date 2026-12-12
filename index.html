@@ -4,17 +4,44 @@
 <meta charset="utf-8">
 <title>Метод «Искра»: память, которая помнит причины</title>
 <style>
-@page { size: A4; margin: 22mm 20mm; }
-body { font-family: Georgia, "PT Serif", "Times New Roman", serif; font-size: 11pt; line-height: 1.55; color: #1a1a1a; margin: 0; }
-h1 { font-size: 21pt; line-height: 1.25; margin: 0 0 6pt; }
-h2 { font-size: 15pt; margin: 20pt 0 6pt; page-break-after: avoid; }
-h3 { font-size: 12.5pt; font-weight: normal; color: #555; margin: 0 0 20pt; }
-p { margin: 0 0 8pt; text-align: justify; hyphens: auto; orphans: 3; widows: 3; }
-ul { margin: 0 0 8pt 18pt; padding: 0; }
-li { margin: 0 0 5pt; text-align: justify; page-break-inside: avoid; }
-hr { border: 0; border-top: 1px solid #cfcfcf; margin: 20pt 0; }
-strong { font-weight: 600; }
-em { font-style: italic; color: #444; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0 auto;
+  max-width: 760px;
+  padding: 64px 24px 96px;
+  font-family: Georgia, "PT Serif", "Times New Roman", serif;
+  font-size: 19px;
+  line-height: 1.72;
+  color: #1f2328;
+  background: #fff;
+}
+h1 { font-size: 2.05rem; line-height: 1.22; margin: 0 0 0.4em; letter-spacing: -0.01em; }
+h2 { font-size: 1.38rem; line-height: 1.32; margin: 2.2em 0 0.55em; }
+h3 { font-size: 1.05rem; font-weight: 400; color: #57606a; margin: 0 0 2em; }
+p { margin: 0 0 1em; }
+ul { margin: 0 0 1em; padding-left: 1.35em; }
+li { margin: 0 0 0.55em; }
+strong { font-weight: 700; }
+em { color: #57606a; }
+hr { border: 0; border-top: 1px solid #d0d7de; margin: 2.6em 0; }
+a { color: #0969da; }
+@media (max-width: 600px) {
+  body { padding: 34px 18px 64px; font-size: 17.5px; }
+  h1 { font-size: 1.65rem; }
+  h2 { font-size: 1.22rem; }
+}
+@media (prefers-color-scheme: dark) {
+  body { background: #0d1117; color: #e6edf3; }
+  h3, em { color: #9198a1; }
+  hr { border-color: #30363d; }
+  a { color: #4493f8; }
+}
+@media print {
+  body { max-width: none; padding: 0; font-size: 11pt; line-height: 1.5; color: #000; background: #fff; }
+  h2 { page-break-after: avoid; }
+  li, p { orphans: 3; widows: 3; }
+}
 </style>
 </head>
 <body>
